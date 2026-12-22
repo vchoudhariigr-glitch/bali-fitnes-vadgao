@@ -15,7 +15,9 @@ export const Section = ({ id, title, sub, children, alt }) => (
 export const Photo = ({ label, className = '', src, alt }) => src
   ? <img src={src} alt={alt || label} loading="lazy" className={`object-cover ${className}`} />
   : <div className={`photo grid place-items-center text-xs text-mute ${className}`}><span>Photo: {label}</span></div>
-export const IMG = { hero: '/images/hero.jpg', about: '/images/about.jpg', rack: '/images/rack.jpg', plates: '/images/plates.jpg', smith: '/images/smith.jpg' }
+const B = import.meta.env.BASE_URL
+export const IMG = { hero: B + 'images/hero.jpg', about: B + 'images/about.jpg', rack: B + 'images/rack.jpg', plates: B + 'images/plates.jpg', smith: B + 'images/smith.jpg' }
+// export const IMG = { hero: '/images/hero.jpg', about: '/images/about.jpg', rack: '/images/rack.jpg', plates: '/images/plates.jpg', smith: '/images/smith.jpg' }
 
 export const PROG = { 'Strength Training': IMG.smith, 'Muscle Building': IMG.plates, 'Personal Training': IMG.rack, 'Functional Training': IMG.about }
 
